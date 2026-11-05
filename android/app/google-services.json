@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "707079900725",
+    "project_id": "verlora-care",
+    "storage_bucket": "verlora-care.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707079900725:android:5196a92d03f6278e9a6b7c",
+        "android_client_info": {
+          "package_name": "com.example.verlora_care"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDk9Lwc4qOIOkf7jqCWYUvwsigHIOx8utA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
