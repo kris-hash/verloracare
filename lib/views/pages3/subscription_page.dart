@@ -636,7 +636,7 @@ class _SubscriptionPageState extends State<SubscriptionPage> {
                   style: ElevatedButton.styleFrom(
                     backgroundColor: const Color(0xFF113322),
                     shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(15),
+                      borderRadius: BorderRadius.circular(10),
                     ),
                     elevation: 0,
                   ),
