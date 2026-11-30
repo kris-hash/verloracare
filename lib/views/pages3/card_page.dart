@@ -184,7 +184,78 @@ class _CardPageState extends State<CardPage> {
                   ),
                 ],
               ),
-              SizedBox(height: 100),
+              SizedBox(height: 250),
+              Row(
+                children: [
+                  Image(
+                    image: AssetImage("images/Group 2 (2).png"),
+                    width: 45,
+                    height: 45,
+                  ),
+                  SizedBox(width: 20),
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        'velora Premium',
+                        style: GoogleFonts.inclusiveSans(
+                          fontSize: 12,
+                          fontWeight: FontWeight.bold,
+                          color: Color(0xFF113322),
+                          height: 1.2,
+                        ),
+                      ),
+                      Text(
+                        'Your personal',
+                        style: GoogleFonts.inclusiveSans(
+                          fontSize: 12,
+                          fontWeight: FontWeight.bold,
+                          color: Color(0xFF113322),
+                          height: 1.2,
+                        ),
+                      ),
+                      Text(
+                        'Skin assistance',
+                        style: GoogleFonts.inclusiveSans(
+                          fontSize: 12,
+                          fontWeight: FontWeight.bold,
+                          color: Color(0xFF113322),
+                          height: 1.2,
+                        ),
+                      ),
+                      Text(
+                        '(Velora',
+                        style: GoogleFonts.inclusiveSans(
+                          fontSize: 12,
+                          fontWeight: FontWeight.bold,
+                          color: Color(0xFF113322),
+                          height: 1.2,
+                        ),
+                      ),
+                      Text(
+                        'Skincare)',
+                        style: GoogleFonts.inclusiveSans(
+                          fontSize: 12,
+                          fontWeight: FontWeight.bold,
+                          color: Color(0xFF113322),
+                          height: 1.2,
+                        ),
+                      ),
+                    ],
+                  ),
+                  Spacer(),
+                  Text(
+                    '13,000.00/month',
+                    style: GoogleFonts.inter(
+                      fontSize: 12,
+                      fontWeight: FontWeight.bold,
+                      color: Color(0xFF113322),
+                      height: 1.2,
+                    ),
+                  ),
+                ],
+              ),
+              SizedBox(height: 50),
               SizedBox(
                 width: double.infinity,
                 height: 50,
