@@ -17,18 +17,14 @@ class Getstarted1Page extends StatelessWidget {
       body: SingleChildScrollView(
         child: Column(
           children: [
-            // 1. Stack holding BOTH the image and the overlapping text container
             Stack(
               alignment: Alignment.bottomCenter,
               children: [
-                // The Base Image Layer
                 Padding(
                   padding: const EdgeInsets.only(top: 110),
                   child: TweenAnimationBuilder<double>(
                     tween: Tween<double>(begin: 1.0, end: 0.0),
-                    duration: const Duration(
-                      seconds: 30,
-                    ), // Fixed: Fast, smooth entrance instead of 30s
+                    duration: const Duration(seconds: 30),
                     curve: Curves.easeOutCubic,
                     builder: (context, value, child) {
                       return Transform.translate(
@@ -50,8 +46,7 @@ class Getstarted1Page extends StatelessWidget {
                   bottom: 0,
                   left: 0,
                   right: 0,
-                  height:
-                      65, // Increased height to cover the higher text position
+                  height: 65,
                   child: ClipRect(
                     child: BackdropFilter(
                       filter: ImageFilter.blur(sigmaX: 15, sigmaY: 20),
@@ -74,20 +69,16 @@ class Getstarted1Page extends StatelessWidget {
                 ),
               ],
             ),
-
-            // 2. The Text Content & Buttons Layout Area
-            // Transforming this container with a negative Y offset pulls it directly UP over the image bounds.
             Transform.translate(
-              offset: const Offset(0, 0), // Adjust this negative number to shift it higher or lower as needed
+              offset: const Offset(0, 0),
               child: Container(
-                color: Colors.transparent, // Keeps the gradient background underneath visible
+                color: Colors.transparent,
                 padding: const EdgeInsets.symmetric(horizontal: 35),
                 child: Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 5),
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      // Primary Headline Text
                       Text(
                         "Meet your skin\ndifferently.",
                         textAlign: TextAlign.center,
@@ -99,8 +90,6 @@ class Getstarted1Page extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(height: 10),
-
-                      // Description Body Text
                       Text(
                         "Get personalized routine for your\nSkin and build a routine designed\njust for your needs.",
                         textAlign: TextAlign.center,
@@ -111,8 +100,6 @@ class Getstarted1Page extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(height: 15),
-
-                      // Carousel Indicators (the small dots)
                       Row(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
@@ -136,8 +123,6 @@ class Getstarted1Page extends StatelessWidget {
                         ],
                       ),
                       const SizedBox(height: 15),
-
-                      // Solid Forest Green "Get started" Button
                       SizedBox(
                         width: double.infinity,
                         height: 50,
